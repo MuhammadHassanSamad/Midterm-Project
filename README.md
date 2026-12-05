@@ -1,26 +1,22 @@
-# Midterm-Project
-A restaurant website developed as part of the Bano Qabil Midterm Examination Group Project. Built using HTML, CSS, and JavaScript.
 # Midterm Project
 
 ## About the Project
-This project is a restaurant website developed as part of the Bano Qabil Midterm Examination Group Project.
+A restaurant website developed as part of the Bano Qabil Midterm Examination Group Project.
 
 ## Technologies Used
 - HTML5
 - CSS3
 - JavaScript
 
-## Team Collaboration
-This project was developed collaboratively using Git and GitHub for version control and team contributions.
+## Team Members
+1. Muhammad Hassan Samad
+2. Muhammad Faiz Shah
 
-## Project Features
-- Responsive website design
-- Restaurant information
-- Food menu
-- Contact section
+## Team Collaboration
+Developed collaboratively using Git and GitHub for version control and team contributions.
 
 ## Project Purpose
-To apply web development skills and demonstrate teamwork, project management, and GitHub collaboration.
+To apply web development skills and demonstrate teamwork and collaboration.
 
 ---
 **Project Type:** Bano Qabil Midterm Examination
